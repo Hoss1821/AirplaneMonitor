@@ -1,2 +1,6 @@
 # Ignore Virtual Environment
 venv/
+env/
+
+# Pycache
+__pycache__/
